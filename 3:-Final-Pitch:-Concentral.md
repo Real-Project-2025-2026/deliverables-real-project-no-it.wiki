@@ -37,4 +37,11 @@ Café owners already have a strong interest in ensuring that students who come s
 [Profit and Loss_Café.xlsm](https://github.com/user-attachments/files/24357067/Profit.and.Loss_Cafe.xlsm)
 
 
+## Our App
+
+### Code: (Michael Gradl & Angela Wang)
+
+
+### Website: (Michael Gradl) 
+
 
