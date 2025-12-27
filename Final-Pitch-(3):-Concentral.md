@@ -25,8 +25,10 @@ By then focusing on cafés in the 13 largest student cities, applying these cons
 
 
 
-###
+### Profit and Loss: (Michael Gradl and Angela Wang)
 
+
+[Profit and Loss_Café.xlsm](https://github.com/user-attachments/files/24357067/Profit.and.Loss_Cafe.xlsm)
 
 
 
