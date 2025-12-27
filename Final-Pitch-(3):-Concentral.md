@@ -13,8 +13,7 @@ The interview analysis highlights that many students experience persistent motiv
 Libraries are widely used for long, concentrated study sessions because they offer a quiet, structured environment and the presence of other students who are also working productively. Yet, especially during exam phases, libraries often reach full capacity, making it hard or impossible to find a place; in those cases students are forced to return home, where focus and motivation drop, and libraries are also not ideal for activities that require speaking out loud.
 Cafés, in contrast, are mainly chosen for shorter or more spontaneous sessions thanks to their proximity, flexible opening times and the availability of food and drinks, which can increase commitment to use the time productively. At the same time, café use is associated with financial costs, subtle pressure to keep consuming and uncertainty about whether prolonged studying is actually welcome, so students lack reliable guidance on which spaces fit their needs and often have to interrupt or abandon study sessions despite the motivational benefits of external locations.
 
-[Problem Statement_Café.xlsm](https://github.com/user-attachments/files/24356783/Problem.Statement_Cafe.xlsm)
-
+[Problem Statement_Café.xlsm](https://github.com/user-attachments/files/24357047/Problem.Statement_Cafe.xlsm)
 
 
 ### Market Size: (Michael Gradl)
