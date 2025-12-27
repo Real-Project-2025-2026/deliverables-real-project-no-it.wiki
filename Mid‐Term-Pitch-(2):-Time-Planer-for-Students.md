@@ -21,7 +21,7 @@ We identified that the productivity software market is our main market, because 
 [Target Market_Learning.xlsm](https://github.com/user-attachments/files/24356682/Target.Market_Learning.xlsm)
 
 
-### Competitors:(Michael Gradl)
+### Competitors: (Michael Gradl)
 After knowing which market we are in, we then needed to understand who we are competing against. Therefore, we created a competitor overview to map out the landscape of productivity tools relevant for our use case. On this map, one axis reflects how strongly a product focuses on learning- and study-specific workflows, while the other axis represents how comprehensive and feature-rich the overall productivity solution is.
 Within this framework, we identified several direct competitors that, like us, specifically target students with study planning, structuring and prioritization features. In addition, we found a number of indirect competitors: broader productivity or note-taking tools that are not built exclusively for students but can still be used to organize learning and manage workload.
 In a next step, we also analyzed the pricing models of these apps, focusing on the direct competitors in our productivity segment. The median price among these direct competitors is 61.80 euros per year, with most providers relying on a monthly or yearly subscription model rather than one-time purchases. This gives us a clear direction for the pricing of our app!
