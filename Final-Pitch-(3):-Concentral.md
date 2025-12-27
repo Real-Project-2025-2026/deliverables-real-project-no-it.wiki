@@ -16,12 +16,18 @@ Cafés, in contrast, are mainly chosen for shorter or more spontaneous sessions 
 [Problem Statement_Café.xlsm](https://github.com/user-attachments/files/24357047/Problem.Statement_Cafe.xlsm)
 
 
-### Market Size: (Michael Gradl)
+### Market Size: (Michael Gradl and Angela Wang)
 For the café side of our product, we estimated the potential market size using a PAM–TAM–SAM–SOM logic. Starting from all cafés in Germany and an average student spend of about 9 euros for coffee and cake, combined with an assumed 15% commission on roughly 200 open days per year, we arrive at a PAM of 3.6 billion euros per year; both the 200 open days and the two 50% filters (student‑friendly cafés and students who would study in cafés) are deliberately very conservative assumptions.
 By then focusing on cafés in the 13 largest student cities, applying these conservative 50% filters and factoring in realistic adoption and install rates for productivity as well as food & drinks apps, this potential narrows down to a TAM of 15 million euros, a SAM of 1.2 million euros and a SOM of 350 thousand euros per year, which appears attainable for our concept in the medium term.
 
 [Market Size_Café.xlsm](https://github.com/user-attachments/files/24356795/Market.Size_Cafe.xlsm)
 
+
+### Occupancy Tracking Tools: (Michael Gradl)
+Several technical options for tracking café occupancy were evaluated, including sensor‑based, camera‑based and automated counting systems, but many of these turned out to be too complex and too expensive for everyday use, especially in smaller cafés. Instead, a very simple and low-cost solution is proposed: café owners regularly enter their current occupancy level themselves via a lightweight interface, so students receive reliable, up‑to‑date information about seat availability.
+Café owners already have a strong interest in ensuring that students who come specifically to study actually find a place; otherwise those students will be frustrated and unlikely to return. By shifting responsibility for occupancy information directly onto the café operators, the system becomes cheaper than any technical estimation and more accurate, because it relies on the people who know their space best.
+ 
+[Occupancy Tracking_Café.pdf](https://github.com/user-attachments/files/24357132/Occupancy.Tracking_Cafe.pdf)
 
 
 
