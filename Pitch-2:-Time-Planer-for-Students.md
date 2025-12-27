@@ -15,6 +15,7 @@ In a next step, we also analyzed the pricing models of these apps, focusing on t
 
 [Competitors Overview_Learning.xlsm](https://github.com/user-attachments/files/24356710/Competitors.Overview_Learning.xlsm)
 
+
 ### Willingness to pay:
 To validate the competitor pricing insights, we also interviewed four students about how they would decide whether to buy such an app. Two of them mentioned that they would use other digital services, specifically Netflix and Spotify, as reference points for an acceptable price level. However, their actual willingness to pay for a study-planning app was significantly lower, at around 29 euros per year, which is clearly below the median price observed among direct competitors. 
 
