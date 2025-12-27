@@ -9,7 +9,9 @@ Looking at their models in detail, a commission of around 15% on the deal value 
 
 
 ### Problem Statement: (Angela Wang)
-xxxx
+The interview analysis highlights that many students experience persistent motivation difficulties when studying, which show up as procrastination, delayed task start and problems maintaining concentration over longer periods. As a self-regulation strategy, they deliberately change their environment and move to external learning spaces such as libraries or cafés to create a psychological separation between leisure and academic work and to trigger a focused “study mode”.
+Libraries are widely used for long, concentrated study sessions because they offer a quiet, structured environment and the presence of other students who are also working productively. Yet, especially during exam phases, libraries often reach full capacity, making it hard or impossible to find a place; in those cases students are forced to return home, where focus and motivation drop, and libraries are also not ideal for activities that require speaking out loud.
+Cafés, in contrast, are mainly chosen for shorter or more spontaneous sessions thanks to their proximity, flexible opening times and the availability of food and drinks, which can increase commitment to use the time productively. At the same time, café use is associated with financial costs, subtle pressure to keep consuming and uncertainty about whether prolonged studying is actually welcome, so students lack reliable guidance on which spaces fit their needs and often have to interrupt or abandon study sessions despite the motivational benefits of external locations.
 
 [Problem Statement_Café.xlsm](https://github.com/user-attachments/files/24356783/Problem.Statement_Cafe.xlsm)
 
