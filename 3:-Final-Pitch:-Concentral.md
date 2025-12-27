@@ -44,12 +44,21 @@ At the very beginning, our team called itself “No IT” because none of us had
 The core app is built with TypeScript and React, giving the codebase strong type safety and a clean, component‑based architecture for cafés, bookings and user profiles. State is handled via hooks and the Context API, combined with memoization and optimistic updates so actions like favoriting or booking feel instant while syncing in the background. Data and authentication are powered by Supabase with PostgreSQL, using relational tables and Row Level Security to keep user data isolated and secure from the start. The whole frontend is bundled with Vite and deployed as a static build, which makes it lightweight, fast and easy to scale.
 
 
-
-
 ### Website: (Michael Gradl) 
 The website is a Progressive Web App with a mobile‑first TailwindCSS layout that feels close to a native app on phones but stays clear and spacious on desktop. Students use an interactive Leaflet/OpenStreetMap view with instant search to discover suitable study cafés, while a separate dashboard lets café owners manage bundles and capacity without distraction. Offline caching, installability and web push notifications make the experience smooth in everyday use, and the site is built and optimized with Vite, then deployed on Netlify’s global CDN for fast loading worldwide. Supabase handles the backend side of the website, including authentication and data storage for cafés, bookings and favorites.
 
 https://www.netlify.com
 https://supabase.com
+
+You can either choose the following Log-Ins or just create your own ones:
+
+1. STUDENTS Log-In:
+s@hm
+1234567
+
+2. CAFES Log-In:
+c@hm
+1234567
+
 
 
