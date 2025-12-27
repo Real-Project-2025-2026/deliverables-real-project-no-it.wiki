@@ -1,5 +1,18 @@
 ....
 
+### Interview XXXXX
+XXXX
+
+[Interviews to find student problems_Learning.xlsm](https://github.com/user-attachments/files/24357103/Interviews.to.find.student.problems_Learning.xlsm)
+
+
+### Interview XXX
+XXXX
+
+[Interview to analyse time management problems_Learning.xlsm](https://github.com/user-attachments/files/24357102/Interview.to.analyse.time.management.problems_Learning.xlsm)
+
+
+
 
 
 ### Our Market: (Michael Gradl)
