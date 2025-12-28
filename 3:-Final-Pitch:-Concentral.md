@@ -23,9 +23,18 @@ Cafés are often used for shorter or more flexible study sessions. Their accessi
 [Interview Students_Café.xlsm](https://github.com/user-attachments/files/24360430/Interview.Students_Cafe.xlsm)
 
 
+### Problem Statement: (Angela Wang)
+The interview analysis highlights that many students experience persistent motivation difficulties when studying, which show up as procrastination, delayed task start and problems maintaining concentration over longer periods. As a self-regulation strategy, they deliberately change their environment and move to external learning spaces such as libraries or cafés to create a psychological separation between leisure and academic work and to trigger a focused “study mode”.
 
+The problem identified centers on the mismatch between students’ motivational needs and the accessibility of suitable study environments. While many students depend on external learning spaces to overcome procrastination, initiate tasks, and maintain focus, these spaces are not consistently available or suitable.
 
+[Problem Statement_Cafe.xlsm](https://github.com/user-attachments/files/24360433/Problem.Statement_Cafe.xlsm)
 
+### Challenges from the Perspective of Cafés
+Cafés face increasing operational challenges, particularly related to fluctuating demand throughout the day. During off-peak hours on working days, large parts of available seating and space remain underutilized, while peak periods are often short and difficult to scale efficiently. At the same time, many cafés experience an overall decline in foot traffic, which further reduces revenue stability. 
+
+### Solution 
+The solution connects two complementary problems: students’ need for flexible study spaces and cafés’ underutilized seating during off-peak hours. While many cafés already offer suitable conditions such as tables, comfortable seating, Wi-Fi, and power outlets, this information is often not transparent, creating uncertainty for students when choosing a place to study. Students benefit from external environments that support focus and productivity, while cafés often have empty tables for large parts of the day. By turning unused café tables into a paid study experience and clearly communicating available study conditions, the platform creates value for both sides. Students gain access to convenient and reliable study spaces, and cafés unlock an additional revenue stream using their existing infrastructure.
 
 
 
@@ -35,13 +44,6 @@ Looking at their models in detail, a commission of around 15% on the deal value 
 
 [Subscription Competitors_Café.xlsm](https://github.com/user-attachments/files/24356794/Subscription.Competitors_Cafe.xlsm)
 
-
-### Problem Statement: (Angela Wang)
-#### Summary The interview analysis highlights that many students experience persistent motivation difficulties when studying, which show up as procrastination, delayed task start and problems maintaining concentration over longer periods. As a self-regulation strategy, they deliberately change their environment and move to external learning spaces such as libraries or cafés to create a psychological separation between leisure and academic work and to trigger a focused “study mode”.
-
-The problem identified centers on the mismatch between students’ motivational needs and the accessibility of suitable study environments. While many students depend on external learning spaces to overcome procrastination, initiate tasks, and maintain focus, these spaces are not consistently available or suitable.
-
-[Problem Statement_Cafe.xlsm](https://github.com/user-attachments/files/24360433/Problem.Statement_Cafe.xlsm)
 
 
 
