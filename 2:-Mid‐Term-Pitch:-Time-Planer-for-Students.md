@@ -31,8 +31,12 @@ As a result, motivation tends to decline over the course of the semester and is 
 
 [Interview to analyse time management problems_Learning.xlsm](https://github.com/user-attachments/files/24357102/Interview.to.analyse.time.management.problems_Learning.xlsm)
 
+### Problem Statement 
 
+Interviews with affected students show that a lack of overview of tasks and study requirements, insufficient motivation, and poor time planning and estimation are the core issues behind students’ time management struggles. These challenges prevent students from organizing their academic workload in a structured and sustainable way.
+As a result, students struggle to answer three fundamental questions: What do I need to study? When should I study? And how do I stay motivated over time?
 
+Taken together, these questions lead to the following core problem: **Students struggle to create study plans that they follow consistently.**
 
 
 ### Our Market: (Michael Gradl)
