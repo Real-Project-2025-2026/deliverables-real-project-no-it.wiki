@@ -37,6 +37,12 @@ Café owners already have a strong interest in ensuring that students who come s
 [Profit and Loss_Café.xlsm](https://github.com/user-attachments/files/24357067/Profit.and.Loss_Cafe.xlsm)
 
 
+### Final Pitch: PDF
+[Final Pitch_Concentral.pdf](https://github.com/user-attachments/files/24358992/Final.Pitch_Concentral.pdf)
+
+
+
+
 ## Our App
 At the very beginning, our team called itself “No IT” because none of us had a computer science background, yet we were expected to build an app prototype. Over time, we dove into programming step by step, experimented a lot and repeatedly rebuilt parts of the project. Along the way, we not only got the prototype working, but also learned an enormous amount about modern web technologies and product development. Today, we can proudly say that this project has massively expanded our horizon and given us skills we would never have expected at the start.
 
