@@ -16,6 +16,20 @@ This instability collides with rapidly rising costs on nearly all fronts. Inflat
 
 [Problems Gastro_Gastro.pdf](https://github.com/user-attachments/files/24357168/Problems.Gastro_Gastro.pdf)
 
+### Target Group 
+
+#### Primary Target Group
+The primary target group consists of **owners of small and medium-sized restaurants**. These individuals operate in a highly labour-intensive environment and typically face tight profit margins. They are directly responsible for key operational decisions, including staffing, scheduling, and payroll management.
+
+#### Characteristics
+Restaurant owners in this segment experience increasing financial pressure due to rising wages and social contributions. At the same time, they frequently struggle with staff shortages, high employee turnover, and ongoing recruitment challenges, which significantly affect daily operations and long-term business stability.
+
+#### Key Needs
+As a result, this target group has several critical needs:
+- Cost control without sacrificing service quality  
+- Easier recruitment and onboarding processes  
+- Strategies for employee retention and motivation  
+- Support in workforce planning and productivity optimization
 
 
 
