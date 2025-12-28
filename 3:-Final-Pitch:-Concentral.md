@@ -50,6 +50,13 @@ The website is a Progressive Web App with a mobile‑first TailwindCSS layout th
 https://www.netlify.com
 https://supabase.com
 
+
+### View the Code via GitHub:
+https://github.com/MichaelGradl/Concentral/blob/main/README.md
+
+### View the App via Netlify: 
+https://concentral.netlify.app
+
 You can either choose the following Log-Ins or just create your own ones:
 
 1. STUDENTS Log-In:
@@ -59,6 +66,4 @@ s@hm
 2. CAFES Log-In:
 c@hm
 1234567
-
-
 
