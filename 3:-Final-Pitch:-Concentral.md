@@ -109,6 +109,16 @@ The profit and loss calculations reflect the phased rollout strategy shown in th
 ## Our App
 At the very beginning, our team called itself “No IT” because none of us had a computer science background, yet we were expected to build an app prototype. Over time, we dove into programming step by step, experimented a lot and repeatedly rebuilt parts of the project. Along the way, we not only got the prototype working, but also learned an enormous amount about modern web technologies and product development. Today, we can proudly say that this project has massively expanded our horizon and given us skills we would never have expected at the start.
 
+### Product Requirements
+
+Based on the identified pains and needs of our target group, we derived the following key requirements for the app. These features aim to create a smooth user experience for students while giving cafés the flexibility to manage their offerings effectively:
+
+- An interactive map to help users discover participating cafés  
+- Search and filter functionality based on available equipment and facilities  
+- Clearly defined study time slots that users can book  
+- Flexible time slots and bundles that can be customized by cafés  
+- A booking management system for cafés to manage reservations and availability
+
 ### Code: (Michael Gradl & Angela Wang)
 The core app is built with TypeScript and React, giving the codebase strong type safety and a clean, component‑based architecture for cafés, bookings and user profiles. State is handled via hooks and the Context API, combined with memoization and optimistic updates so actions like favoriting or booking feel instant while syncing in the background. Data and authentication are powered by Supabase with PostgreSQL, using relational tables and Row Level Security to keep user data isolated and secure from the start. The whole frontend is bundled with Vite and deployed as a static build, which makes it lightweight, fast and easy to scale.
 
