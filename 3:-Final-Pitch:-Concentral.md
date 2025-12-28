@@ -5,8 +5,22 @@
 
 
 
-### Interview with Students: 
-To get a deeper understanding of how students actually learn, we conducted a structured interview and asked in detail where they study, how often they leave their home, and what kind of learning environment they look for (noise level, location, exam phase, etc.). Around two thirds of respondents said they regularly go outside to study, with most of them choosing university libraries or dedicated study rooms, while cafés are only used by a small fraction despite their potential as flexible spaces. The data also showed that all interviewed students at some point struggle to find a suitable place, especially during exam periods when libraries are full and seats are hard to get. Even outside exam season, noise level, crowding and uncertainty about available spots were recurring problems, so students often end up staying at home although many of them would actually prefer an external learning space that supports focus and motivation.
+### Student Interview: External Study Spaces
+
+#### Purpose
+After identifying motivation as a key underlying issue, we decided to focus more specifically on studying outside the home and its role in supporting motivation. To deepen our understanding, we conducted additional interviews with students, exploring their learning locations, preferences, and experiences with external study spaces.
+ 
+#### Methodology
+A total of 12 university students participated in this interview phase. To examine whether the identified challenges were specific to the local context, four additional students from universities in other cities were interviewed. The interviews were semi-structured and based on open-ended questions and were conducted either face to face or via telephone.
+
+#### Findings
+The interviews showed that for many students, leaving their home to study is closely linked to motivation rather than learning ability itself. Several participants explained that studying at home is associated with relaxation, distractions, or noisy living situations, making it difficult to get started. In contrast, external environments such as libraries, university study rooms, or cafés help create a clear mental separation between leisure and work, which supports task initiation and sustained focus. Being surrounded by other students who are also studying was frequently described as motivating, as it creates a sense of shared effort and social accountability. Some students also mentioned that studying with friends outside the home makes learning feel less exhausting and more engaging.
+
+Libraries are mainly chosen for their structured, work-oriented atmosphere. Being surrounded by other students who are also studying increases motivation and creates a sense of social accountability, making it easier to stay focused and avoid procrastination. Quiet conditions, large desks, power outlets, and stable internet support long and concentrated study sessions. However, students also highlighted several negative aspects. During exam periods, libraries are often overcrowded, seats must be reserved in advance, and time slots can be limited. Even outside of exam periods, students reported difficulties finding available study spaces in libraries, particularly when studying with friends from other universities, as reservations were often required. This lack of availability makes spontaneous studying difficult and can lead to frustration or abandonment of study plans. Some students also mentioned that libraries are not suitable for all tasks, particularly those that require speaking, discussion, or a more relaxed environment.
+
+Cafés are often used for shorter or more flexible study sessions. Their accessibility, background noise, and availability of food and drinks can make studying feel less rigid and more approachable. For some students, the act of spending money increases commitment and reduces the likelihood of disengaging. At the same time, cafés come with clear drawbacks. Students reported they felt pressured to which was closely linked to uncertainty about how long they were allowed to stay in these spaces. Noise levels and lack of appropriate equipment, such as power outlets or large tables, can also limit their suitability for longer study sessions.
+
+
 
 [Interview Students_Café.xlsm](https://github.com/user-attachments/files/24359346/Interview.Students_Cafe.xlsm)
 
