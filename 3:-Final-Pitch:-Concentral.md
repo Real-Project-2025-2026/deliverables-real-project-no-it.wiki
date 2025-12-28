@@ -1,5 +1,19 @@
 ...
 
+### Interview with Shops:
+[Interview Shops_Café.xlsm](https://github.com/user-attachments/files/24359345/Interview.Shops_Cafe.xlsm)
+
+
+
+### Interview with Students: 
+To get a deeper understanding of how students actually learn, we conducted a structured interview and asked in detail where they study, how often they leave their home, and what kind of learning environment they look for (noise level, location, exam phase, etc.). Around two thirds of respondents said they regularly go outside to study, with most of them choosing university libraries or dedicated study rooms, while cafés are only used by a small fraction despite their potential as flexible spaces. The data also showed that all interviewed students at some point struggle to find a suitable place, especially during exam periods when libraries are full and seats are hard to get. Even outside exam season, noise level, crowding and uncertainty about available spots were recurring problems, so students often end up staying at home although many of them would actually prefer an external learning space that supports focus and motivation.
+
+[Interview Students_Café.xlsm](https://github.com/user-attachments/files/24359346/Interview.Students_Cafe.xlsm)
+
+
+
+
+
 
 ### Subscription Competitors: (Michael Gradl)
 In our analysis of potential revenue streams, platforms with similar two-sided models such as OpenTable, Too Good To Go and TheFork served as important benchmarks. These services typically charge partner venues either a fixed fee per booking or a commission on the transaction value, rather than billing end customers directly.
