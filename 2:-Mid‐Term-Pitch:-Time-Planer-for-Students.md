@@ -42,5 +42,6 @@ Next, we asked ourselves how large this opportunity actually is and calculated t
 
 
 
-
+Mid-Term Pitch: PDF
+[Midterm_Pitch_NoIT_4.pdf](https://github.com/user-attachments/files/24358988/Midterm_Pitch_NoIT_4.pdf)
 
