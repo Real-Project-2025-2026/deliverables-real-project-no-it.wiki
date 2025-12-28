@@ -1,13 +1,33 @@
 ....
 
-### Interview XXXXX
-XXXX
+### First Student Interview 
+
+#### Purpose
+The interviews were conducted to gain an initial overview of students’ experiences with stress in university life. An exploratory interview approach was chosen to allow participants to freely describe their challenges.
+
+#### Methodology
+The sample consisted of 50 university students from a wide range of academic disciplines, including business, engineering, medicine, social sciences, and tourism-related programs. Most participants were enrolled in bachelor’s programs, with a smaller number of Master’s and Staatsexamen students. Participants ranged in age from early to late twenties and included both working and non-working students across different semesters. The interviews were semi-structured and based on open-ended questions and were conducted either face to face or via telephone.
+
+#### Findings
+Struggles regarding time management and workload were mentioned most frequently as a source of stress (24 mentions). Students reported difficulties balancing lectures, self-study, deadlines and exams. Closely related to this, exam and performance pressure was the second most prominent challenge (16 mentions). Many students described exam periods as particularly overwhelming due to the large amount of material, closely scheduled assessments, and the pressure to achieve good grades. The third major challenge concerned teaching quality and understanding (14 mentions). Students frequently expressed that lectures are difficult to follow, contain too much information, or fail to clearly communicate what content is most relevant for exams, forcing them to rely heavily on self-study.
+
 
 [Interviews to find student problems_Learning.xlsm](https://github.com/user-attachments/files/24357103/Interviews.to.find.student.problems_Learning.xlsm)
 
 
-### Interview XXX
-XXXX
+### Second Stundent Interview XXX
+
+#### Purpose
+The purpose of the second interview phase was to gain a deeper understanding of the challenges identified in the initial interviews, with a particular focus on time management and workload. The interviews aimed to explore the underlying factors contributing to these difficulties and to identify where the core issues originate.
+
+#### Methodology
+Eight students who had explicitly reported difficulties in these areas during the first interview were selected. The interviews were semi-structured and based on open-ended questions and were conducted either face to face or via telephone.
+
+#### Findings
+Students described having many tasks running in parallel and struggling to decide where to start, which often leads to procrastination and delayed task initiation. Beyond organizational difficulties, these challenges are closely tied to motivational issues. Large amounts of material, and unrealistic estimations of time were described as overwhelming and demotivating, increasing avoidance rather than action. Many students reported that they know what they should do, but lack the motivation or mental energy to begin, especially when tasks feel abstract and long-term.
+
+As a result, motivation tends to decline over the course of the semester and is often replaced by stress-driven action toward the end, particularly during exam phases. Students reported studying under intense time pressure, feeling unprepared, and being unable to follow self-made study plans because these plans do not create enough commitment or external pressure. Although academic success is important to them, effective work often only begins once deadlines become urgent. To support motivation, students emphasized the need for clearer structure, realistic planning, and external accountability. Several also mentioned that changing their study environment helps them overcome start barriers, reduce distractions, and enter a more focused mindset.
+
 
 [Interview to analyse time management problems_Learning.xlsm](https://github.com/user-attachments/files/24357102/Interview.to.analyse.time.management.problems_Learning.xlsm)
 
