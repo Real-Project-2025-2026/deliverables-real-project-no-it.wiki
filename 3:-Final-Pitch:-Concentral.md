@@ -101,6 +101,64 @@ The profit and loss calculations reflect the phased rollout strategy shown in th
 
 [Profit and Loss_Café.xlsm](https://github.com/user-attachments/files/24357067/Profit.and.Loss_Cafe.xlsm)
 
+### Roadmap
+
+By the end of year 3 (2028) we'll work on the market diversification​ and geographic expansion​, we are looking to have a strong presence across major German cities and start implementing in Austria​. Is important to choose a good strategy to move into other countries, the reasons behind picking Austria is the student density of the city, for the city to have a café / co‑working culture, a high smartphone and app usage, good app spending and a language & similarity to Germany starting with culturally similar markets. As to market diversification, we expand beyond students to working professionals, who use cafés for remote work and meetings and have higher purchasing power. At the same time, we introduce B2B subscriptions for cafés and small companies, as well as contextual advertising. This allows us to significantly increase revenue per user without changing our core product.
+
+Regarding user growth:
+​
+In Germany we are looking at 30–35% YoY growth, this comes from translating our current monthly user additions into a slower growth rate that is consistent with both our own P&L data and SaaS benchmark curves:​ End of Year 3 users → 13,000 (users from year 2) × 1.30–1.35 = 16,900–17,550 users​
+In Austria we project to have 3,000-5,000 active users, Austria student population is 280K (https://www.statistik.at/en) and with a 10% market ratio comparing with Germany, if we now that 13,000 users in Germany after 2 years, then we have a 0.44% penetration of German students (13,000 ÷ 2,900,000) then we would have 0.44% of 280,000 students = 1,255 users But we are not starting from scratch in Austria, the product is already validated, there is a clear onboarding playbook, existing café pitch, and marketing assets ready. 
+
+As of partners growth:​
+​
+We started from the 3,623 cafés in your 13 student cities. Then we have a 50% “student‑friendly” assumption (1,800 realistic targets).​ By the end of year 3 we are looking at 450 partners which is a 62% YoY growth), taking into consideration the finishing rollout in Germany (onboarding more of the remaining student‑friendly cafés).​ As well as starting Austria (Vienna + 1 or 2 more cities) which adds a few hundred potential partner cafés.​
+
+By the end of year 4 (2029) we'll focus on the European expansion​, in other words, having multi-country presence
+
+By year 4:​
+Switzerland: ​
+ Student population: 190K(https://www.bfs.admin.ch/bfs/en/home.html) (7% of Germany)​
+ Expected users by EOY4: 836​
+Netherlands​
+ Student population: 900K (https://www.cbs.nl/en-gb) (31% of Germany)​
+ Expected customers by EOY4: 3,960​
+Germany: 17K → 22K customers (25-30% growth, slowing)​
+Austria: 1,255K → 3K customers (50% growth, faster as brand awareness grows)​
+
+Year 3 to 4: from 450 to 650partners (44% YoY growth):​
+ Germany is close to its practical ceiling (we’ve captured maybe 30% of the student‑friendly cafés).​
+ Austria grows further.​
+ Launch some new countries ( Switzerland, the Netherlands), adding another pool of cafés.
+
+Users: 25K​
+Partners: 650​
+Multi-stream revenue ​
+Corporate office spaces​
+B2B/B2C balance​
+
+By the end of year 5 (2030) Scaling &
+Optimization​
+
+Continental coverage​
+Users: 45K​
+Partners: 900​
+Diversifies Growth​
+Corporate packages ​
+International advertising​
+Adjacent services​
+
+By year 5:​
+Germany:27K​
+Austria: 4K​
+Switzerland: 1K​
+Netherlands: 5K​
+France: 7K (https://www.enseignementsup-recherche.gouv.fr/fr)​
+Belgium: 2K (https://statbel.fgov.be/en)​
+Total: 50K active customers
+
+Year 4 to 5 : from 650 to 900 partners (38% YoY growth):​
+ We are still adding partners in new countries. But in the older markets you’re closer to saturation, so the percentage growth is lower even if the absolute number of new partners is still   significant.
 
 ### Final Pitch: PDF
 [Final Pitch_Concentral.pdf](https://github.com/user-attachments/files/24358992/Final.Pitch_Concentral.pdf)
