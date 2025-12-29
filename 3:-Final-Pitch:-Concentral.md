@@ -114,51 +114,19 @@ As of partners growth:​
 ​
 We started from the 3,623 cafés in your 13 student cities. Then we have a 50% “student‑friendly” assumption (1,800 realistic targets).​ By the end of year 3 we are looking at 450 partners which is a 62% YoY growth), taking into consideration the finishing rollout in Germany (onboarding more of the remaining student‑friendly cafés).​ As well as starting Austria (Vienna + 1 or 2 more cities) which adds a few hundred potential partner cafés.​
 
-By the end of year 4 (2029) we'll focus on the European expansion​, in other words, having multi-country presence
+By the end of year 4 (2029), our focus will move from just entering new markets to expanding across Europe in a more structured way. The goal is to show that our model works outside the DACH region by operating in several countries and proving the product has strong international demand.
 
-By year 4:​
-Switzerland: ​
- Student population: 190K(https://www.bfs.admin.ch/bfs/en/home.html) (7% of Germany)​
- Expected users by EOY4: 836​
-Netherlands​
- Student population: 900K (https://www.cbs.nl/en-gb) (31% of Germany)​
- Expected customers by EOY4: 3,960​
-Germany: 17K → 22K customers (25-30% growth, slowing)​
-Austria: 1,255K → 3K customers (50% growth, faster as brand awareness grows)​
+As of users growth we expect to reach around 25k users by entering two new markets, Switzerland and the Netherlands:
+-Switzerland is a small but high value market, even though the student        population is 190K(https://www.bfs.admin.ch/bfs/en/home.html), which is 7% of Germany, we expected 836 users by EOY4
+-The Netherlands has a much larger population, around 900K (https://www.cbs.nl/en-gb), which is 31% of Germany, and a strong café culture making it similar to our early German markets. We expect to gain around 3,960​ by EOY4
+At the same time our existing market will continue growing: 
+-In Germany we'll focus on retention, the growing rate is slower, we are looking at 22K customers, growing at 25-30% growth
+-In Austria the growing rate is faster as brand awareness increases ending the year with 3K customers.
 
-Year 3 to 4: from 450 to 650partners (44% YoY growth):​
- Germany is close to its practical ceiling (we’ve captured maybe 30% of the student‑friendly cafés).​
- Austria grows further.​
- Launch some new countries ( Switzerland, the Netherlands), adding another pool of cafés.
+As of partners growth:​
+Our partner network will grow to 650 partners (44% YoY growth). In Germany is close to its practical ceiling, so the expansion will focus o adding high quality venues in Vienna, Zurich, Amsterdam. This year is also a turning point for our business model, we'll expand beyond a consumer app ad launch corporate office spaces, selling subscriptions to companies that want to offer flexible remote work options to their employees. This helps balance B2C revenue with stable recurring B2B income.
 
-Users: 25K​
-Partners: 650​
-Multi-stream revenue ​
-Corporate office spaces​
-B2B/B2C balance​
-
-By the end of year 5 (2030) Scaling &
-Optimization​
-
-Continental coverage​
-Users: 45K​
-Partners: 900​
-Diversifies Growth​
-Corporate packages ​
-International advertising​
-Adjacent services​
-
-By year 5:​
-Germany:27K​
-Austria: 4K​
-Switzerland: 1K​
-Netherlands: 5K​
-France: 7K (https://www.enseignementsup-recherche.gouv.fr/fr)​
-Belgium: 2K (https://statbel.fgov.be/en)​
-Total: 50K active customers
-
-Year 4 to 5 : from 650 to 900 partners (38% YoY growth):​
- We are still adding partners in new countries. But in the older markets you’re closer to saturation, so the percentage growth is lower even if the absolute number of new partners is still   significant.
+By the end of year 5 (2030) we'll enter a scaling & optimization​ phase, the focus will shift from opening new cities to strengthening our presence across Europe and increasing revenue per user. Our targets are 50k users and 900 partners. We will enter French speaking markets, starting with France and Belgium. France will be our largest expansion so far, and we expect to onboard around 7k(https://www.enseignementsup-recherche.gouv.fr/fr) users and Belgium 2K (https://statbel.fgov.be/en)​. Combined with continued growth in existing markets, Germany 27K​, Austria 4K​, Switzerland 1K​, the Netherlands 5K​. As of partners we are still adding partners in new countries. But in the older markets you’re closer to saturation, so the percentage growth is lower even if the absolute number of new partners is still   significant. We'll also look into international advertising, positioning our 900 location network as a media channel for global brands targeting Gen Z and young professionals, as well as corporate packages scaling our work from from anywhere offering and turning our café network into a distributed office solution
 
 ### Final Pitch: PDF
 [Final Pitch_Concentral.pdf](https://github.com/user-attachments/files/24358992/Final.Pitch_Concentral.pdf)
