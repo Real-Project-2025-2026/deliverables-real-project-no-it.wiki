@@ -16,7 +16,7 @@ This instability collides with rapidly rising costs on nearly all fronts. Inflat
 
 [Problems Gastro_Gastro.pdf](https://github.com/user-attachments/files/24357168/Problems.Gastro_Gastro.pdf)
 
-### Target Group 
+### Target Group (Angela Wang)
 
 #### Primary Target Group
 The primary target group consists of **owners of small and medium-sized restaurants**. These individuals operate in a highly labour-intensive environment and typically face tight profit margins. They are directly responsible for key operational decisions, including staffing, scheduling, and payroll management.
@@ -31,6 +31,7 @@ As a result, this target group has several critical needs:
 - Strategies for employee retention and motivation  
 - Support in workforce planning and productivity optimization
 
+### Conclusion
 After deeper research, we quickly realized that issues within this sector were complex and difficult to address and we did not have the expertise within our team to solve this problem. This led us to reflect on what we shared as a team. As university students ourselves, we decided to shift our focus toward university life and the challenges associated with it.
 ### First Pitch: PDF
 
