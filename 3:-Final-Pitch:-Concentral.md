@@ -59,6 +59,7 @@ By then focusing on cafés in the 13 largest student cities, applying these cons
 ### Competitors for our App: (Michael Gradl)
 To map our competitive position, we created a landscape that measures both the productivity and study place finder focus on one axis and the food and drinks market focus on the other. Most existing solutions cluster in the extremes: players like TheFork, Too Good To Go and Affluences focus heavily on food and drinks with little attention to student study needs, while local campus solutions such as Seat Navigator and UB Platzfinder focus purely on finding study spaces but ignore the revenue opportunity through food and beverages.
 We, with our product, sit at the intersection of both axes—a true blue ocean with no direct competitors. This unique position reflects a genuine market gap, but it also highlights why no one has filled it yet: the challenge lies in coordinating with café operators, who are already stretched thin with staffing and cost pressures. Getting cafés to commit, update occupancy data and embrace a new booking system requires sustained relationship building and clear communication of benefits, which is far more effort than building a pure software product.
+[Competitors Map_Café.pdf](https://github.com/user-attachments/files/24385445/Competitors.Map_Cafe.pdf)
 
 
 
