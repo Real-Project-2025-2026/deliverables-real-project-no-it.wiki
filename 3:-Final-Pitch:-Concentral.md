@@ -44,7 +44,7 @@ Looking at their models in detail, a commission of around 15% on the deal value 
 
 [Subscription Competitors_Café.xlsm](https://github.com/user-attachments/files/24356794/Subscription.Competitors_Cafe.xlsm)
 
-### Market: (Michael Gradl)
+### Our Market: (Michael Gradl)
 
 
 
