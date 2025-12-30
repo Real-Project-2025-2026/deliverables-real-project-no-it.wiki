@@ -44,9 +44,9 @@ Looking at their models in detail, a commission of around 15% on the deal value 
 
 [Subscription Competitors_Café.xlsm](https://github.com/user-attachments/files/24356794/Subscription.Competitors_Cafe.xlsm)
 
+
 ### Our Market: (Michael Gradl)
-
-
+Our app bridges two markets at once: productivity and food & drinks. On one side, we make studying more efficient by helping students find suitable cafés and book time in advance, reducing the time wasted searching for a quiet spot. On the other side, we drive sales and foot traffic for partner cafés through coffee and cake bundles, turning study bookings into real revenue. This dual approach creates a unique position where both students and café owners benefit: students get the environment they need to focus, and cafés get predictable demand even during slow hours.
 
 
 ### Market Size: (Michael Gradl and Angela Wang)
