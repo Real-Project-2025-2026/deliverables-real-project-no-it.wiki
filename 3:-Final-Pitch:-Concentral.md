@@ -50,7 +50,7 @@ Our app bridges two markets at once: productivity and food & drinks. On one side
 
 
 ### Market Size: (Michael Gradl and Angela Wang)
-For the café side of our product, we estimated the potential market size using a PAM–TAM–SAM–SOM logic. Starting from all cafés in Germany and an average student spend of about 9 euros for coffee and cake, combined with an assumed 15% commission on roughly 200 open days per year, we arrive at a PAM of 3.6 billion euros per year; both the 200 open days and the two 50% filters (student‑friendly cafés and students who would study in cafés) are deliberately very conservative assumptions.
+For the café side of our product, we estimated the potential market size using a PAM-TAM-SAM-SOM logic. Starting from all cafés in Germany and an average student spend of about 9 euros for coffee and cake, combined with an assumed 15% commission on roughly 200 open days per year, we arrive at a PAM of 3.6 billion euros per year; both the 200 open days and the two 50% filters (student-friendly cafés and students who would study in cafés) are deliberately very conservative assumptions.
 By then focusing on cafés in the 13 largest student cities, applying these conservative 50% filters and factoring in realistic adoption and install rates for productivity as well as food & drinks apps, this potential narrows down to a TAM of 15 million euros, a SAM of 1.2 million euros and a SOM of 350 thousand euros per year, which appears attainable for our concept in the medium term.
 
 [Market Size_Café.xlsm](https://github.com/user-attachments/files/24356795/Market.Size_Cafe.xlsm)
@@ -58,7 +58,7 @@ By then focusing on cafés in the 13 largest student cities, applying these cons
 
 ### Competitors for our App: (Michael Gradl)
 To map our competitive position, we created a landscape that measures both the productivity and study place finder focus on one axis and the food and drinks market focus on the other. Most existing solutions cluster in the extremes: players like TheFork, Too Good To Go and Affluences focus heavily on food and drinks with little attention to student study needs, while local campus solutions such as Seat Navigator and UB Platzfinder focus purely on finding study spaces but ignore the revenue opportunity through food and beverages.
-We, with our product, sit at the intersection of both axes—a true blue ocean with no direct competitors. This unique position reflects a genuine market gap, but it also highlights why no one has filled it yet: the challenge lies in coordinating with café operators, who are already stretched thin with staffing and cost pressures. Getting cafés to commit, update occupancy data and embrace a new booking system requires sustained relationship building and clear communication of benefits, which is far more effort than building a pure software product.
+We, with our product, sit at the intersection of both axes. This is a true blue ocean with no direct competitors. This unique position reflects a genuine market gap, but it also highlights why no one has filled it yet: the challenge lies in coordinating with café operators, who are already stretched thin with staffing and cost pressures. Getting cafés to commit, update occupancy data and embrace a new booking system requires sustained relationship building and clear communication of benefits, which is far more effort than building a pure software product.
 
 [Competitors Map_Café.pdf](https://github.com/user-attachments/files/24385445/Competitors.Map_Cafe.pdf)
 
@@ -117,7 +117,7 @@ By the end of year 3 (2028) we'll work on the market diversification​ and geog
 
 Regarding user growth:
 ​
-In Germany we are looking at 30–35% YoY growth, this comes from translating our current monthly user additions into a slower growth rate that is consistent with both our own P&L data and SaaS benchmark curves:​ End of Year 3 users → 13,000 (users from year 2) × 1.30–1.35 = 16,900–17,550 users​
+In Germany we are looking at 30-35% YoY growth, this comes from translating our current monthly user additions into a slower growth rate that is consistent with both our own P&L data and SaaS benchmark curves:​ End of Year 3 users → 13,000 (users from year 2) × 1.30-1.35 = 16,900-17,550 users​
 In Austria we project to have 3,000-5,000 active users, Austria student population is 280K (https://www.statistik.at/en) and with a 10% market ratio comparing with Germany, if we now that 13,000 users in Germany after 2 years, then we have a 0.44% penetration of German students (13,000 ÷ 2,900,000) then we would have 0.44% of 280,000 students = 1,255 users But we are not starting from scratch in Austria, the product is already validated, there is a clear onboarding playbook, existing café pitch, and marketing assets ready. 
 
 As of partners growth:​
