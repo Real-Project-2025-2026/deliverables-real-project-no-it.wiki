@@ -44,7 +44,7 @@ Looking at their models in detail, a commission of around 15% on the deal value 
 
 [Subscription Competitors_Café.xlsm](https://github.com/user-attachments/files/24356794/Subscription.Competitors_Cafe.xlsm)
 
-
+### Market (Michael Gradl)
 
 
 ### Market Size: (Michael Gradl and Angela Wang)
@@ -52,6 +52,11 @@ For the café side of our product, we estimated the potential market size using 
 By then focusing on cafés in the 13 largest student cities, applying these conservative 50% filters and factoring in realistic adoption and install rates for productivity as well as food & drinks apps, this potential narrows down to a TAM of 15 million euros, a SAM of 1.2 million euros and a SOM of 350 thousand euros per year, which appears attainable for our concept in the medium term.
 
 [Market Size_Café.xlsm](https://github.com/user-attachments/files/24356795/Market.Size_Cafe.xlsm)
+
+
+### Competitors for our app (Michael Gradl)
+
+
 
 
 ### Occupancy Tracking Tools: (Michael Gradl)
