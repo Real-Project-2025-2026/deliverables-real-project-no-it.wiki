@@ -44,7 +44,9 @@ Looking at their models in detail, a commission of around 15% on the deal value 
 
 [Subscription Competitors_Café.xlsm](https://github.com/user-attachments/files/24356794/Subscription.Competitors_Cafe.xlsm)
 
-### Market (Michael Gradl)
+### Market: (Michael Gradl)
+
+
 
 
 ### Market Size: (Michael Gradl and Angela Wang)
@@ -54,7 +56,7 @@ By then focusing on cafés in the 13 largest student cities, applying these cons
 [Market Size_Café.xlsm](https://github.com/user-attachments/files/24356795/Market.Size_Cafe.xlsm)
 
 
-### Competitors for our app (Michael Gradl)
+### Competitors for our App: (Michael Gradl)
 
 
 
