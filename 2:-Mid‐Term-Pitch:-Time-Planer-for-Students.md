@@ -15,7 +15,7 @@ Struggles regarding time management and workload were mentioned most frequently 
 [Interviews to find student problems_Learning.xlsm](https://github.com/user-attachments/files/24357103/Interviews.to.find.student.problems_Learning.xlsm)
 
 
-### Second Stundent Interview 
+### Second Stundent Interview (Michael Gradl and Angela Wang)
 
 #### Purpose
 The purpose of the second interview phase was to gain a deeper understanding of the challenges identified in the initial interviews, with a particular focus on time management and workload. The interviews aimed to explore the underlying factors contributing to these difficulties and to identify where the core issues originate.
@@ -31,14 +31,14 @@ As a result, motivation tends to decline over the course of the semester and is 
 
 [Interview to analyse time management problems_Learning.xlsm](https://github.com/user-attachments/files/24357102/Interview.to.analyse.time.management.problems_Learning.xlsm)
 
-### Problem Statement 
+### Problem Statement (Angela Wang)
 
 Interviews with affected students show that a lack of overview of tasks and study requirements, insufficient motivation, and poor time planning and estimation are the core issues behind students’ time management struggles. These challenges prevent students from organizing their academic workload in a structured and sustainable way.
 As a result, students struggle to answer three fundamental questions: What do I need to study? When should I study? And how do I stay motivated over time?
 
 Taken together, these questions lead to the following core problem: **Students struggle to create study plans that they follow consistently.**
 
-### Product Requirements
+### Product Requirements (Angela Wang)
 From the needs and pain points of our target group, we derived the core product requirements, which are structured around three central pillars: overview, scheduling, and motivation.
 
 #### Overview: 
