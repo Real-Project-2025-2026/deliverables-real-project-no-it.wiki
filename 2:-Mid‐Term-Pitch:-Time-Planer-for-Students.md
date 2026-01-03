@@ -42,7 +42,8 @@ Taken together, these questions lead to the following core problem: **Students s
 
 From the Interviews we have conducted with the students we were able to detect the significant pain points and the implications coming with it. This helped us a lot to also identify the gains and needs and eventually create a clear  target group and buyer persona. This was a crucial step to form an idea of what the product requirements have to look like and features have to be implemented. 
 
-**Pain Points, Gains and Needs
+** Pain Points, Gains and Needs
+
 We separated the major pain points of the students into three main categories:  
 Lack of overview, scheduling difficulties and lack of motivation
 For every pain point category, we created a list of what this pain specifically means for the student. 
@@ -51,6 +52,7 @@ The gains the students would have from a solution to their pain points were then
 
 With the pains and gains we were able to create a list of actual needs of the students. 
 See the mentioned lists here: 
+
 [Gains Pains and Needs.xlsx](https://github.com/user-attachments/files/24415186/Gains.Pains.and.Needs.xlsx)
 
 
