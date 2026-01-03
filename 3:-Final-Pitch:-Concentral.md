@@ -90,6 +90,44 @@ Café owners already have a strong interest in ensuring that students who come s
  
 [Occupancy Tracking_Café.pdf](https://github.com/user-attachments/files/24357132/Occupancy.Tracking_Cafe.pdf)
 
+### Marketing Strategy and Marketing Channels (David Gölz)
+
+For our Marketing Strategy for Concentral we decided on a Mixed Method Approach concerning the marketing channels, meaning we are going to make use of Offline and Online channels to promote our application. A primary objective here was to also balance a robust B2C-Strategy aimed at students and a B2B approach for Café partners to ensure that supply and demand perform equally well. 
+  
+***Strategic timeline and expansion***
+The implementation is scheduled to begin in April 2026 and will continue through the end of 2027. Following the initial launch phase, the strategy includes a scalable expansion plan: starting in October 2026, the service will expand every three months to include two additional major German cities (Hamburg, Cologne, Frankfurt, Aachen, Bochum, Düsseldorf, Leipzig, and Stuttgart). 
+
+### B2C Marketing 
+
+***Offline Channels***
+
+***Flyers Posters and Stickers:***
+We chose Flyers, posters, and stickers because they are effective marketing channels for our app as they create visibility in the physical world, getting attention where digital advertising is often overlooked. They allow us direct engagement with students, right where the need for Concentral occurs, for example in a full library. With a simple call to action, such as a QR code leading to the app download, the interest can be quickly converted into installs. Additionally, it is very cost-efficient and the success can be easily measured through KPIs (absolute QR code scans, scan to install rate, cost per offline install, location performance). 
+
+***Extreme low cost offers***
+Extreme low-cost offers are an effective acquisition strategy for us inspired by approaches used by platforms such as Uber Eats. By offering attractive bundles, such as a coffee and cake deal, exclusively to new users, we create a strong incentive to download and register. A high volume of these offers is made available during the first six months to accelerate early user growth, with a gradual reduction as downloads increase. These offers will be stocked up when expanding to other major German cities.
+
+
+***Online Channels***
+
+***App Store and Google Play Ads***
+App Store and Google Play Ads are highly effective channels for promoting an app because they reach users with strong download intent directly at the point of search and discovery. Apple Search Ads and Google Ads offer excellent cost efficiency, as performance can be optimized based on cost per click. This makes them an effective marketing method in relation to price. A key strength of Concentral is the unique combination of “Food & Drink” and “Productivity,” which allows for precise keyword targeting and differentiation within both categories. Through highly measurable KPIs as Cost per tap, cost per install, tap to install rate or keyword performance, we can constantly monitor and adjust our resources that we use for these Ads.  
+
+***Instagram and Tik Tok Videos***
+Instagram and TikTok videos are also highly effective marketing channels for Concentral because they are among the most popular social media platforms within our target group. Both platforms enable strong reach at relatively low cost. By maintaining a steady flow of short, engaging video content, we can continuously trigger the algorithms, increase visibility, and build momentum over time. This format is particularly helpful to show features and general functionalities of Concentral. 
+
+***Social Media Ads***
+Paid advertising on Instagram and TikTok, comes with higher costs but is a highly effective marketing channel due to its strong targeting capabilities. By intensifying ad spending during key periods such as the beginning of the semester and exam phases, we can reach users at moments of peak relevance and intent. These platforms allow us to consistently engage a large audience, making them, in the long term, our most significant channel for acquiring new customers and driving sustained growth. With Instagram Insights and Tik Tok Analytics we can monitor page views, reach, engagement, Click through Rate and Follower growth. 
+ 
+### B2B Marketing
+
+***Personal visits:***
+Approaching cafés through direct sales and personal visits is highly effective because it builds trust, allows for immediate relationship building, and enables us to clearly communicate the value of the app in a face-to-face setting. 
+***Referrals to other Cafés:***
+Referrals to other cafés further strengthen this approach by leveraging existing partnerships and social proof, which lowers acquisition effort and increases credibility as the gastronomy scene is often based on word-of-mouth communication.
+
+***Direct Messaging:***
+Additionally, direct messaging via Instagram provides a fast, low-cost, and scalable way to reach the café owners where they are already active, making it easy to initiate conversations and follow up meetings.
 
 
 ### Profit and Loss: (Michael Gradl and Angela Wang)
