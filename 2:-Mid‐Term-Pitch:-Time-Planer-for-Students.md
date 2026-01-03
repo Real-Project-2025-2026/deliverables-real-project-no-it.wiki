@@ -63,6 +63,27 @@ See the mentioned lists here:
 
 [Gains Pains and Needs.xlsx](https://github.com/user-attachments/files/24415186/Gains.Pains.and.Needs.xlsx)
 
+### Customer Segmentation (David Gölz)
+
+Knowing the pains, gains and needs of the students, the next step was to create a clear customer segmentation. This would help us having a clear and structured idea for whom we are creating our product and eventually what the product should look like to meet the customers needs. For that we combined different aspects of pains and gains and grouped them into three different segments:
+
+**Planner & Organizer:** 
+Students who often lose track of their tasks or have difficulty estimating how much time they need. Value overview and planning.
+
+**Prioritizer and Focus Optimizer:** 
+Students who have difficulty getting started or sticking with it in the long term. Highly dependent on motivation.
+
+**Motivation Seeker:**
+Students who have many tasks at once and find it difficult to decide where to start.
+ 
+The detailed customer segmentation can be found in the Excel below. 
+
+### Buyer Persona (David Gölz)
+
+The goal of creating the Buyer Persona was transforming the abstract customer segments into a realistic (fictional) and tangible person we want to address with our product including more detailed information about them. In our case it was most useful to again create 3 buyer personas according to the three identified customer segments including general data about them (Age, Gender, Hobbies etc.), a short biography and their goals concerning their time management.
+ 
+The detailed 3 Buyer Personas can be found in the Excel below. 
+
 
 
 ### Product Requirements (Angela Wang)
