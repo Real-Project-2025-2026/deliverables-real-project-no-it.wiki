@@ -30,6 +30,20 @@ The problem identified centers on the mismatch between students’ motivational 
 
 [Problem Statement_Cafe.xlsm](https://github.com/user-attachments/files/24360433/Problem.Statement_Cafe.xlsm)
 
+### Problem validation
+
+After the problem identification phase, we conducted a market validation to test whether potential users would engage with the solution we proposed and if there was a real demand for convenient study spaces outside of libraries. Rather than relying only on the interview data we created a QR code campaign that measured the real user behaviour.
+
+The validation strategy entered on two physical marketing campaigns across two high traffic Munich university areas, Pasing and Lothstrasse. Posters were designed and installed to advertise the core value proposition, affordable coffee and cake bundles available through a study focused booking app. Each poster featured a unique QR code that allowed the team to track the engagement. Over the course of one week there were 40 scans across both locations, which demonstrates clear user interest in the proposed offering. Although it may seem like a low number, is not if we contextualise it, the students understood the value proposition, found the call to action compelling enough to take action and were willing to download or explore an app for the service.
+
+### Design strategy
+
+> Logo  and visual identity: the Concetral logo features a person with a lightbulb framed within a location pin. The location pin shows conviniénce and place based discovery as in a map finding functionality, the person indicates the human centered and community aspect of studying in shared spaces, and the lightbulb represents ideas, learning and intellectual engagement beyond the booking a table concept to position studying as a core benefit. 
+
+> Color palette and brand psychology: We've chosen forest green (#4A7C6B), warm brown (#4A3728), and cream beige (#F5F0E8) as our core palette due to the following. Forest green represents growth, sustainability and focus reinforcing the studying and productivity narrative as well as suggesting a natural habitat. Warm brown shows comfort, warmth evoking the coffee café atmosphere that appeals to students seeking a welcoming study space. Cream beige makes the design feels less corporate and more organic which aligns with the indie café positioning 
+
+> Poster design:
+
 ### Challenges from the Perspective of Cafés
 Cafés face increasing operational challenges, particularly related to fluctuating demand throughout the day. During off-peak hours on working days, large parts of available seating and space remain underutilized, while peak periods are often short and difficult to scale efficiently. At the same time, many cafés experience an overall decline in foot traffic, which further reduces revenue stability. 
 
