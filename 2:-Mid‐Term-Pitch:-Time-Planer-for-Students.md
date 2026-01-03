@@ -42,7 +42,7 @@ Taken together, these questions lead to the following core problem: **Students s
 
 From the Interviews we have conducted with the students we were able to detect the significant pain points and the implications coming with it. This helped us a lot to also identify the gains and needs and eventually create a clear  target group and buyer persona. This was a crucial step to form an idea of what the product requirements have to look like and features have to be implemented. 
 
-** Pain Points, Gains and Needs
+**Pain Points, Gains and Needs**
 
 We separated the major pain points of the students into three main categories:  
 Lack of overview, scheduling difficulties and lack of motivation
