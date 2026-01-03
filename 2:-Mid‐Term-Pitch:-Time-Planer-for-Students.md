@@ -45,12 +45,13 @@ From the Interviews we have conducted with the students we were able to detect t
 **Pain Points, Gains and Needs**
 
 We separated the major pain points of the students into three main categories:  
-Lack of overview, scheduling difficulties and lack of motivation
+Lack of overview, scheduling difficulties and lack of motivation.
 For every pain point category, we created a list of what this pain specifically means for the student. 
 
 The gains the students would have from a solution to their pain points were then also listed in connection to one of the categories mentioned above.
 
 With the pains and gains we were able to create a list of actual needs of the students. 
+
 See the mentioned lists here: 
 
 [Gains Pains and Needs.xlsx](https://github.com/user-attachments/files/24415186/Gains.Pains.and.Needs.xlsx)
