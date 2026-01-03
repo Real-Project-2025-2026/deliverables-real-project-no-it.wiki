@@ -50,7 +50,14 @@ For every pain point category, we created a list of what this pain specifically 
 
 The gains the students would have from a solution to their pain points were then also listed in connection to one of the categories mentioned above.
 
-With the pains and gains we were able to create a list of actual needs of the students. 
+With the pains and gains we were able to create a list of actual needs of the students. In summary the key findings were:
+
+Scheduling Difficulties: 
+Realistic and flexible time planning that distributes workload evenly and adapts to progress to avoid overload and meet deadlines.
+
+Lack of overview: Clear guidance on which tasks are most important at any given time to maintain focus and reduce overwhelm.
+
+Motivation: Support in getting started on tasks, small motivating wins, and continuous positive feedback to stay consistent long term with realistic goals.
 
 See the mentioned lists here: 
 
