@@ -38,11 +38,14 @@ The validation strategy entered on two physical marketing campaigns across two h
 
 ### Design strategy
 
-> Logo  and visual identity: the Concetral logo features a person with a lightbulb framed within a location pin. The location pin shows conviniénce and place based discovery as in a map finding functionality, the person indicates the human centered and community aspect of studying in shared spaces, and the lightbulb represents ideas, learning and intellectual engagement beyond the booking a table concept to position studying as a core benefit. 
+Logo  and visual identity: the Concetral logo features a person with a lightbulb framed within a location pin. The location pin shows conviniénce and place based discovery as in a map finding functionality, the person indicates the human centered and community aspect of studying in shared spaces, and the lightbulb represents ideas, learning and intellectual engagement beyond the booking a table concept to position studying as a core benefit. 
 
-> Color palette and brand psychology: We've chosen forest green (#4A7C6B), warm brown (#4A3728), and cream beige (#F5F0E8) as our core palette due to the following. Forest green represents growth, sustainability and focus reinforcing the studying and productivity narrative as well as suggesting a natural habitat. Warm brown shows comfort, warmth evoking the coffee café atmosphere that appeals to students seeking a welcoming study space. Cream beige makes the design feels less corporate and more organic which aligns with the indie café positioning 
+Naming strategy: Concentral combines the ideas of concentration and centrality, expressing that the app is the central place where students find spaces to focus outside their homes. The name is also easy to remember in multiple European languages and is reinforce visually by the logo.
 
-> Poster design:
+Color palette and brand psychology: We've chosen forest green (#4A7C6B), warm brown (#4A3728), and cream beige (#F5F0E8) as our core palette due to the following. Forest green represents growth, sustainability and focus reinforcing the studying and productivity narrative as well as suggesting a natural habitat. Warm brown shows comfort, warmth evoking the coffee café atmosphere that appeals to students seeking a welcoming study space. Cream beige makes the design feels less corporate and more organic which aligns with the indie café positioning 
+
+Poster design: We use a bundle offer as an interest point, the prominent 4,99€ price point featuring coffee and cake is strategically positioned as the min element of the poster, serving multiple strategic purposes, it eliminates uncertainty about spending, students know exactly what they are paying and receiving removing one of the key friction point identify in the interview phase regarding the uncertainty of wether the students were really welcoming in the cafes for long amounts of time. By promoting a pre determined bundle rather than open ended seating, the poster signals to the partner cafés that Concentral will drive specific predictable revenue rather than ambiguous costumer flows.
+
 
 ### Challenges from the Perspective of Cafés
 Cafés face increasing operational challenges, particularly related to fluctuating demand throughout the day. During off-peak hours on working days, large parts of available seating and space remain underutilized, while peak periods are often short and difficult to scale efficiently. At the same time, many cafés experience an overall decline in foot traffic, which further reduces revenue stability. 
