@@ -57,7 +57,7 @@ Realistic and flexible time planning that distributes workload evenly and adapts
 
 Lack of overview: Clear guidance on which tasks are most important at any given time to maintain focus and reduce overwhelm.
 
-Motivation: Support in getting started on tasks, small motivating wins, and continuous positive feedback to stay consistent long term with realistic goals.
+Lack of Motivation: Support in getting started on tasks, small motivating wins, and continuous positive feedback to stay consistent long term with realistic goals.
 
 See the mentioned lists here: 
 
