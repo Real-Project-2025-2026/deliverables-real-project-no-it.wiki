@@ -38,7 +38,7 @@ As a result, students struggle to answer three fundamental questions: What do I 
 
 Taken together, these questions lead to the following core problem: **Students struggle to create study plans that they follow consistently.**
 
-###Customer Pains, Gains and Needs (David Gölz)
+### Customer Pains, Gains and Needs (David Gölz)
 
 From the Interviews we have conducted with the students we were able to detect the significant pain points and the implications coming with it. This helped us a lot to also identify the gains and needs and eventually create a clear  target group and buyer persona. This was a crucial step to form an idea of what the product requirements have to look like and features have to be implemented. 
 
