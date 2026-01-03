@@ -35,8 +35,7 @@ The problem identified centers on the mismatch between students’ motivational 
 After the problem identification phase, we conducted a market validation to test whether potential users would engage with the solution we proposed and if there was a real demand for convenient study spaces outside of libraries. Rather than relying only on the interview data we created a QR code campaign that measured the real user behaviour.
 
 The validation strategy entered on two physical marketing campaigns across two high traffic Munich university areas, Pasing and Lothstrasse. Posters were designed and installed to advertise the core value proposition, affordable coffee and cake bundles available through a study focused booking app. Each poster featured a unique QR code that allowed the team to track the engagement. Over the course of one week there were 40 scans across both locations, which demonstrates clear user interest in the proposed offering. Although it may seem like a low number, is not if we contextualise it, the students understood the value proposition, found the call to action compelling enough to take action and were willing to download or explore an app for the service.
-<img width="1414" height="2000" alt="Green and Beige Minimalist Illustrative Vintage Coffee Shop Flyer -6" src="https://github.com/user-attachments/assets/6a7f94c6-1d57-4622-b396-de78fbe7c1b4" />
-<img width="1414" height="2000" alt="Green and Beige Minimalist Illustrative Vintage Coffee Shop Flyer -4" src="https://github.com/user-attachments/assets/16b6bc4f-12c3-4c3a-8e50-b510d8a607af" />
+
 
 
 
