@@ -138,6 +138,9 @@ Our partner network will grow to 650 partners (44% YoY growth). In Germany is cl
 
 By the end of year 5 (2030) we'll enter a scaling & optimization​ phase, the focus will shift from opening new cities to strengthening our presence across Europe and increasing revenue per user. Our targets are 50k users and 900 partners. We will enter French speaking markets, starting with France and Belgium. France will be our largest expansion so far, and we expect to onboard around 7k(https://www.enseignementsup-recherche.gouv.fr/fr) users and Belgium 2K (https://statbel.fgov.be/en)​. Combined with continued growth in existing markets, Germany 27K​, Austria 4K​, Switzerland 1K​, the Netherlands 5K​. As of partners we are still adding partners in new countries. But in the older markets you’re closer to saturation, so the percentage growth is lower even if the absolute number of new partners is still   significant. We'll also look into international advertising, positioning our 900 location network as a media channel for global brands targeting Gen Z and young professionals, as well as corporate packages scaling our work from from anywhere offering and turning our café network into a distributed office solution
 
+
+
+
 ### Final Pitch: PDF
 [Final Pitch_Concentral.pdf](https://github.com/user-attachments/files/24358992/Final.Pitch_Concentral.pdf)
 
