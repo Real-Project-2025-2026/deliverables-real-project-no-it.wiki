@@ -52,12 +52,14 @@ The gains the students would have from a solution to their pain points were then
 
 With the pains and gains we were able to create a list of actual needs of the students. In summary the key findings were:
 
-Scheduling Difficulties: 
+**Scheduling Difficulties:** 
 Realistic and flexible time planning that distributes workload evenly and adapts to progress to avoid overload and meet deadlines.
 
-Lack of overview: Clear guidance on which tasks are most important at any given time to maintain focus and reduce overwhelm.
+**Lack of overview:** 
+Clear guidance on which tasks are most important at any given time to maintain focus and reduce overwhelm.
 
-Lack of Motivation: Support in getting started on tasks, small motivating wins, and continuous positive feedback to stay consistent long term with realistic goals.
+**Lack of Motivation:** 
+Support in getting started on tasks, small motivating wins, and continuous positive feedback to stay consistent long term with realistic goals.
 
 See the mentioned lists here: 
 
@@ -84,6 +86,7 @@ The goal of creating the Buyer Persona was transforming the abstract customer se
  
 The detailed 3 Buyer Personas can be found in the Excel below. 
 
+[Customer Segmentation and Buyer Persona.xlsx](https://github.com/user-attachments/files/24415627/Customer.Segmentation.and.Buyer.Persona.xlsx)
 
 
 ### Product Requirements (Angela Wang)
