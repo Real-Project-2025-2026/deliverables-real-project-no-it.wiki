@@ -132,7 +132,7 @@ The profit and loss calculations reflect the phased rollout strategy shown in th
 
 [Profit and Loss_Café.xlsm](https://github.com/user-attachments/files/24357067/Profit.and.Loss_Cafe.xlsm)
 
-### Marketing Strategy and Marketing Channels: (David Gölz)
+## Marketing Strategy and Marketing Channels: (David Gölz)
 
 For our Marketing Strategy for Concentral we decided on a Mixed Method Approach concerning the marketing channels, meaning we are going to make use of Offline and Online channels to promote our application. A primary objective here was to also balance a robust B2C-Strategy aimed at students and a B2B approach for Café partners to ensure that supply and demand perform equally well. 
   
