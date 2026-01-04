@@ -59,7 +59,7 @@ The validation strategy entered on two physical marketing campaigns across two h
 
 
 
-### Design strategy: (Ana Lamiquiz)
+### Design strategy: (Ana Lamiquiz and Nikolai Ebert)
 
 Logo  and visual identity: the Concetral logo features a person with a lightbulb framed within a location pin. The location pin shows conviniénce and place based discovery as in a map finding functionality, the person indicates the human centered and community aspect of studying in shared spaces, and the lightbulb represents ideas, learning and intellectual engagement beyond the booking a table concept to position studying as a core benefit. 
 
