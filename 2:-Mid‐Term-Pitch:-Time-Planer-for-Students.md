@@ -1,7 +1,7 @@
 ## Introduction
 ....
 
-### First Student Interview (All)
+### First Student Interview: (All)
 
 #### Purpose
 The interviews were conducted to gain an initial overview of students’ experiences with stress in university life. An exploratory interview approach was chosen to allow participants to freely describe their challenges.
@@ -16,7 +16,7 @@ Struggles regarding time management and workload were mentioned most frequently 
 [Interviews to find student problems_Learning.xlsm](https://github.com/user-attachments/files/24357103/Interviews.to.find.student.problems_Learning.xlsm)
 
 
-### Second Stundent Interview (Michael Gradl and Angela Wang)
+### Second Student Interview: (Michael Gradl and Angela Wang)
 
 #### Purpose
 The purpose of the second interview phase was to gain a deeper understanding of the challenges identified in the initial interviews, with a particular focus on time management and workload. The interviews aimed to explore the underlying factors contributing to these difficulties and to identify where the core issues originate.
@@ -32,14 +32,14 @@ As a result, motivation tends to decline over the course of the semester and is 
 
 [Interview to analyse time management problems_Learning.xlsm](https://github.com/user-attachments/files/24357102/Interview.to.analyse.time.management.problems_Learning.xlsm)
 
-### Problem Statement (Angela Wang)
+### Problem Statement: (Angela Wang)
 
 Interviews with affected students show that a lack of overview of tasks and study requirements, insufficient motivation, and poor time planning and estimation are the core issues behind students’ time management struggles. These challenges prevent students from organizing their academic workload in a structured and sustainable way.
 As a result, students struggle to answer three fundamental questions: What do I need to study? When should I study? And how do I stay motivated over time?
 
 Taken together, these questions lead to the following core problem: **Students struggle to create study plans that they follow consistently.**
 
-### Customer Pains, Gains and Needs (David Gölz)
+### Customer Pains, Gains and Needs: (David Gölz)
 
 From the Interviews we have conducted with the students we were able to detect the significant pain points and the implications coming with it. This helped us a lot to also identify the gains and needs and eventually create a clear  target group and buyer persona. This was a crucial step to form an idea of what the product requirements have to look like and features have to be implemented. 
 
@@ -66,7 +66,7 @@ See the mentioned lists here:
 
 [Gains Pains and Needs.xlsx](https://github.com/user-attachments/files/24415186/Gains.Pains.and.Needs.xlsx)
 
-### Customer Segmentation (David Gölz)
+### Customer Segmentation: (David Gölz)
 
 Knowing the pains, gains and needs of the students, the next step was to create a clear customer segmentation. This would help us having a clear and structured idea for whom we are creating our product and eventually what the product should look like to meet the customers needs. For that we combined different aspects of pains and gains and grouped them into three different segments:
 
@@ -81,7 +81,7 @@ Students who have many tasks at once and find it difficult to decide where to st
  
 The detailed customer segmentation can be found in the Excel below. 
 
-### Buyer Persona (David Gölz)
+### Buyer Persona: (David Gölz)
 
 The goal of creating the Buyer Persona was transforming the abstract customer segments into a realistic (fictional) and tangible person we want to address with our product including more detailed information about them. In our case it was most useful to again create 3 buyer personas according to the three identified customer segments including general data about them (Age, Gender, Hobbies etc.), a short biography and their goals concerning their time management.
  
@@ -90,7 +90,7 @@ The detailed 3 Buyer Personas can be found in the Excel below.
 [Customer Segmentation and Buyer Persona.xlsx](https://github.com/user-attachments/files/24415627/Customer.Segmentation.and.Buyer.Persona.xlsx)
 
 
-### Product Requirements (Angela Wang)
+### Product Requirements: (Angela Wang)
 From the needs and pain points of our target group, we derived the core product requirements, which are structured around three central pillars: overview, scheduling, and motivation.
 
 #### Overview
