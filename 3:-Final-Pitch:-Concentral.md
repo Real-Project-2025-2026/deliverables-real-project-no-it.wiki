@@ -1,11 +1,11 @@
-...
+## Introduction
 
-### Interview with Shops:
+### Interview with Shops: (David Gölz and Nikolai Ebert)
 [Interview Shops_Café.xlsm](https://github.com/user-attachments/files/24359345/Interview.Shops_Cafe.xlsm)
 
 
 
-### Student Interview: External Study Spaces
+### Student Interview: External Study Spaces: (All)
 
 #### Purpose
 After identifying motivation as a key underlying issue, we decided to focus more specifically on studying outside the home and its role in supporting motivation. To deepen our understanding, we conducted additional interviews with students, exploring their learning locations, preferences, and experiences with external study spaces.
@@ -39,7 +39,7 @@ The validation strategy entered on two physical marketing campaigns across two h
 
 
 
-### Design strategy
+### Design strategy: (Ana Lamiquiz)
 
 Logo  and visual identity: the Concetral logo features a person with a lightbulb framed within a location pin. The location pin shows conviniénce and place based discovery as in a map finding functionality, the person indicates the human centered and community aspect of studying in shared spaces, and the lightbulb represents ideas, learning and intellectual engagement beyond the booking a table concept to position studying as a core benefit. 
 
@@ -130,7 +130,7 @@ The profit and loss calculations reflect the phased rollout strategy shown in th
 
 [Profit and Loss_Café.xlsm](https://github.com/user-attachments/files/24357067/Profit.and.Loss_Cafe.xlsm)
 
-### Marketing Strategy and Marketing Channels (David Gölz)
+### Marketing Strategy and Marketing Channels: (David Gölz)
 
 For our Marketing Strategy for Concentral we decided on a Mixed Method Approach concerning the marketing channels, meaning we are going to make use of Offline and Online channels to promote our application. A primary objective here was to also balance a robust B2C-Strategy aimed at students and a B2B approach for Café partners to ensure that supply and demand perform equally well. 
   
@@ -179,7 +179,7 @@ Referrals to other cafés further strengthen this approach by leveraging existin
 
 Additionally, direct messaging via Instagram provides a fast, low-cost, and scalable way to reach the café owners where they are already active, making it easy to initiate conversations and follow up meetings.
 
-### Roadmap
+### Roadmap: (Ana Lamiquiz)
 
 By the end of year 3 (2028) we'll work on the market diversification​ and geographic expansion​, we are looking to have a strong presence across major German cities and start implementing in Austria​. Is important to choose a good strategy to move into other countries, the reasons behind picking Austria is the student density of the city, for the city to have a café / co‑working culture, a high smartphone and app usage, good app spending and a language & similarity to Germany starting with culturally similar markets. As to market diversification, we expand beyond students to working professionals, who use cafés for remote work and meetings and have higher purchasing power. At the same time, we introduce B2B subscriptions for cafés and small companies, as well as contextual advertising. This allows us to significantly increase revenue per user without changing our core product.
 
@@ -218,7 +218,7 @@ By the end of year 5 (2030) we'll enter a scaling & optimization​ phase, the f
 ## Our App
 At the very beginning, our team called itself “No IT” because none of us had a computer science background, yet we were expected to build an app prototype. Over time, we dove into programming step by step, experimented a lot and repeatedly rebuilt parts of the project. Along the way, we not only got the prototype working, but also learned an enormous amount about modern web technologies and product development. Today, we can proudly say that this project has massively expanded our horizon and given us skills we would never have expected at the start.
 
-### Product Requirements
+### Product Requirements: (Angela Wang)
 
 Based on the identified pains and needs of our target group, we derived the following key requirements for the app. These features aim to create a smooth user experience for students while giving cafés the flexibility to manage their offerings effectively:
 
