@@ -127,9 +127,11 @@ Next, we asked ourselves how large this opportunity actually is and calculated t
 
 [Market Size_Learning.xlsm](https://github.com/user-attachments/files/24356703/Market.Size_Learning.xlsm)
 
-### Paying model and market expectations: (Nikolai Ebert)
+### Paying model: (Nikolai Ebert)
 Based on an analysis of competitors and the willingness to pay, the “freemium model” was identified as a suitable monetization system for the market in question. This model is common in the productivity and learning app sector and allows users to initially access the core benefits of the product free of charge, while advanced features are unlocked via a paid upgrade.
 In the market for productivity apps, monetization usually takes place via a comparatively low pay conversion rate, with only a small proportion of active users becoming paying customers. However, this approach is well established and is compensated for by high user numbers and long-term use. The key to the success of a freemium model is a clear distinction between the free basic offering and premium features that offer noticeable added value.
+
+### Market expectations: (Nikolai Ebert)
 Furthermore, market analysis shows that the app market is developing positively overall. App spending in the productivity sector in particular is growing steadily, indicating increasing acceptance of digital tools for self-organization and performance enhancement. At the same time, there is growing interest in productivity apps, driven by increasing pressure to perform, the increasing digitization of everyday life, and greater personal responsibility for time and work management. Overall, these developments underscore the economic appeal of a freemium approach in this market environment and confirm the long-term relevance of productivity-oriented applications for students.
  
 
