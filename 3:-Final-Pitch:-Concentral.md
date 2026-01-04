@@ -30,6 +30,17 @@ To further specify the target group, a buyer persona was developed for the stude
 Among other things, the buyer persona describes typical study situations, motivational drivers, barriers in everyday learning, and decision-making factors when choosing an external learning location. This made it possible to define more clearly which aspects are particularly relevant for students, such as the reliability of available places, predictable learning times, or an atmosphere conducive to learning.
 During the project, the buyer persona served as a reference framework for conceptual and design decisions. Functions, information architecture, and tone of communication were regularly reviewed based on this persona to ensure that the product remained consistently aligned with the actual needs of the target group.
 
+### Café owner segmentation (David Gölz)
+
+Having students as our target group on the customer side, we also had to segment cafés into two distinct categories to make our acquisition and onboarding approach effectively.
+
+**Early adopters**
+
+Cafés that are already open and supportive of students using their spaces for studying. These partners enable a quick and smooth implementation of Concentral. For this group, strong engagement, close support, and a high level of service from our side are essential to build trust, ensure successful adoption, and establish credibility for the platform.
+
+**Hesitaters**
+
+Cafés that are initially uncertain about the concrete benefits of Concentral. While they are generally open to implementation, they require proven value and measurable results before committing fully. These cafés tend to observe the performance and outcomes of early adopters over time. Therefore, the visible success and positive experiences of early adopters are crucial, as they serve as social proof and a key driver in convincing hesitaters to adopt the app. 
 
 
 ### Problem Statement: (Angela Wang)
