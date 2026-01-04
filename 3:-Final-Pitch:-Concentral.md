@@ -93,7 +93,7 @@ Café owners already have a strong interest in ensuring that students who come s
 [Occupancy Tracking_Café.pdf](https://github.com/user-attachments/files/24357132/Occupancy.Tracking_Cafe.pdf)
 
 
-### Profit and Loss: (Michael Gradl and Angela Wang)
+## Profit and Loss: (Michael Gradl and Angela Wang)
 The project starts with an initial app development phase lasting four months. During this period, costs mainly consist of prototyping and pilot expenses using no-code tools, followed by the engagement of a full-time developer for support. After the initial launch, development continues with a part-time developer to ensure consistent improvements and maintenance at lower monthly costs.
 A beta version of the app is released to a limited group of users at the beginning of March, allowing for early feedback and testing. Public publishing follows at the end of April, marking the official market entry of the app.
 Marketing activities start with the public launch of the app. Early efforts focus on Munich and Berlin to establish a strong initial user base, before expanding to additional cities such as Hamburg, Cologne, Frankfurt, Aachen, Bochum, Düsseldorf, Leipzig, and Stuttgart. Marketing channels include flyers, posters, social media advertising, referral programs, and in-store promotions, with spending distributed over time to support gradual geographic expansion.
