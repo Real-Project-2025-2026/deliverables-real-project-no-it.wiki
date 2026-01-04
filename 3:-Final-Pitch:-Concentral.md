@@ -25,6 +25,13 @@ Cafés are often used for shorter or more flexible study sessions. Their accessi
 [Interview Students_Café.xlsm](https://github.com/user-attachments/files/24360430/Interview.Students_Cafe.xlsm)
 
 
+### Buyer persona: Students as the primary user group: (Nikolai Ebert)
+To further specify the target group, a buyer persona was developed for the student side of the product. It is based on the previously collected interview results and summarizes key behaviors, needs, and expectations of students in a consistent user profile. The aim was to translate the abstract findings from the research into a tangible and actionable perspective.
+Among other things, the buyer persona describes typical study situations, motivational drivers, barriers in everyday learning, and decision-making factors when choosing an external learning location. This made it possible to define more clearly which aspects are particularly relevant for students, such as the reliability of available places, predictable learning times, or an atmosphere conducive to learning.
+During the project, the buyer persona served as a reference framework for conceptual and design decisions. Functions, information architecture, and tone of communication were regularly reviewed based on this persona to ensure that the product remained consistently aligned with the actual needs of the target group.
+
+
+
 ### Problem Statement: (Angela Wang)
 The interview analysis highlights that many students experience persistent motivation difficulties when studying, which show up as procrastination, delayed task start and problems maintaining concentration over longer periods. As a self-regulation strategy, they deliberately change their environment and move to external learning spaces such as libraries or cafés to create a psychological separation between leisure and academic work and to trigger a focused “study mode”.
 
