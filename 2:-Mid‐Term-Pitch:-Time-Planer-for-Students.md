@@ -1,7 +1,7 @@
 ## Introduction
 ....
 
-### First Student Interview 
+### First Student Interview (All)
 
 #### Purpose
 The interviews were conducted to gain an initial overview of students’ experiences with stress in university life. An exploratory interview approach was chosen to allow participants to freely describe their challenges.
