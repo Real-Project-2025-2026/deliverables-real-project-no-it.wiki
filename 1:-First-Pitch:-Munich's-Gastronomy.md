@@ -16,7 +16,7 @@ This instability collides with rapidly rising costs on nearly all fronts. Inflat
 
 [Problems Gastro_Gastro.pdf](https://github.com/user-attachments/files/24357168/Problems.Gastro_Gastro.pdf)
 
-### Validation of the problems : (Nikolai Ebert)
+### Validation of the problems: (Nikolai Ebert)
 Discussions were held with restaurant managers in Munich to review the structural problem areas identified previously. The statements from these interviews confirmed the existing assumptions. In particular, the high-cost burden of personnel was cited as a key reason that shapes the economic situation of many businesses and is further exacerbated by fluctuating capacity utilization.
 In addition, restaurant managers repeatedly referred to conditions beyond their control. Decisions at federal and state level, as well as the general economic situation, are putting many businesses under severe pressure and significantly restricting their entrepreneurial freedom. The operators emphasized that they must adapt to these external conditions, which threaten the existence of many restaurants. The discussions thus make it clear that a significant part of the current challenges lie outside the direct sphere of influence of restaurants.
 
