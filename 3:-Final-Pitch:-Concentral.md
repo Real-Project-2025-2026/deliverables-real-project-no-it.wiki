@@ -54,6 +54,17 @@ Color palette and brand psychology: We've chosen forest green (#4A7C6B), warm br
 Poster design: We use a bundle offer as an interest point, the prominent 4,99€ price point featuring coffee and cake is strategically positioned as the min element of the poster, serving multiple strategic purposes, it eliminates uncertainty about spending, students know exactly what they are paying and receiving removing one of the key friction point identify in the interview phase regarding the uncertainty of wether the students were really welcoming in the cafes for long amounts of time. By promoting a pre determined bundle rather than open ended seating, the poster signals to the partner cafés that Concentral will drive specific predictable revenue rather than ambiguous costumer flows.
 
 
+### Offline marketing test: flyers and QR code tracking: (Nikolai Ebert)
+An initial offline marketing test was conducted to test the visibility of the concept in a real student environment. Flyers with QR codes were created and posted at locations close to the university, including university buildings, libraries, and heavily frequented paths on campus.
+The use of QR codes made it possible to track exactly how often and at which locations the flyers were noticed and actively scanned. This allowed initial conclusions to be drawn about the effectiveness of individual locations and the general level of interest in the product.
+
+
+### Evaluation and learnings from the QR code experiment: (Nikolai Ebert and David Gölz)
+The collected scan data was systematically evaluated and provided valuable insights for the further go-to-market approach. The results showed that university-related locations are generally well suited for reaching students who are actively looking for learning and work opportunities.
+At the same time, it became clear that the visibility, placement, and context of the flyers have a significant impact on the scan rate. These learnings are being directly incorporated into the further marketing strategy and are helping to plan future measures in a more targeted, data-driven, and efficient manner.
+
+
+
 ### Challenges from the Perspective of Cafés
 Cafés face increasing operational challenges, particularly related to fluctuating demand throughout the day. During off-peak hours on working days, large parts of available seating and space remain underutilized, while peak periods are often short and difficult to scale efficiently. At the same time, many cafés experience an overall decline in foot traffic, which further reduces revenue stability. 
 
