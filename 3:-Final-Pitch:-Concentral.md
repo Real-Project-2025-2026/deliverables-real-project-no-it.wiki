@@ -86,10 +86,15 @@ At the same time, it became clear that the visibility, placement, and context of
 
 Parallel to the development of the brand identity, targeted discussions were held with café operators to validate the supply side of the marketplace. The aim of these interviews was to assess the basic interest in participating in the segment and to better understand the conditions under which cafés would be willing to participate.
 The discussions revealed that many operators are fundamentally open to the concept, especially if it generates additional business during slower times of the day. At the same time, an analysis was conducted to determine which cafés are particularly well suited from an operational perspective. Important criteria included:
+
 •    stable internet connection,
+
 •    available power connections,
+
 •    sufficiently large tables,
+
 •    and a fundamental openness to guests staying for longer periods of time.
+
 These discussions provided valuable insights into which cafés are realistic partners and what requirements the product must meet on the operator’ side.
 Location and suitability analysis of cafés:
 Based on the interviews, a qualitative assessment was made to determine which types of cafés are particularly well suited to the usage concept. This showed that not every café is equally suitable. The decisive factor is not so much the size or popularity of a location, but rather its infrastructure and daily structure.
