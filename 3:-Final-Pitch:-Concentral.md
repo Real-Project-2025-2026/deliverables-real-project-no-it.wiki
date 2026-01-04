@@ -45,7 +45,9 @@ The validation strategy entered on two physical marketing campaigns across two h
 
 Logo  and visual identity: the Concetral logo features a person with a lightbulb framed within a location pin. The location pin shows conviniénce and place based discovery as in a map finding functionality, the person indicates the human centered and community aspect of studying in shared spaces, and the lightbulb represents ideas, learning and intellectual engagement beyond the booking a table concept to position studying as a core benefit. 
 
-Naming strategy: Concentral combines the ideas of concentration and centrality, expressing that the app is the central place where students find spaces to focus outside their homes. The name is also easy to remember in multiple European languages and is reinforce visually by the logo.
+Naming strategy: A key part of early product development was defining a clear and meaningful name. The name Concentral is a deliberate combination of the words “concentrate” and “central.” It sums up the core of the product idea. Students should find central locations in their city where they can concentrate on their work.
+The name conveys both the functional benefits and the spatial aspect of the product. At the same time, it is short, internationally understandable, and easy to remember, which is particularly relevant in the app and marketing context. The name thus supports not only the positioning of the product, but also its recognizability within and outside cities.
+
 
 Color palette and brand psychology: We've chosen forest green (#4A7C6B), warm brown (#4A3728), and cream beige (#F5F0E8) as our core palette due to the following. Forest green represents growth, sustainability and focus reinforcing the studying and productivity narrative as well as suggesting a natural habitat. Warm brown shows comfort, warmth evoking the coffee café atmosphere that appeals to students seeking a welcoming study space. Cream beige makes the design feels less corporate and more organic which aligns with the indie café positioning 
 
