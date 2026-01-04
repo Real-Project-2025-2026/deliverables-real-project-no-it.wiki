@@ -93,13 +93,13 @@ The detailed 3 Buyer Personas can be found in the Excel below.
 ### Product Requirements (Angela Wang)
 From the needs and pain points of our target group, we derived the core product requirements, which are structured around three central pillars: overview, scheduling, and motivation.
 
-#### Overview: 
+#### Overview
 The product must provide students with a clear and immediate overview of all relevant study information, including tasks, deadlines, and current progress. All required data should be easy and quick to input, allowing students to understand at a glance what needs to be done and what their current workload looks like.
 
-#### Scheduling: 
+#### Scheduling
 Based on this input, the product should support students in planning their time by distributing study tasks realistically across available time slots. The schedule must remain flexible and easily adjustable to accommodate changes, such as shifting deadlines or unexpected interruptions.
 
-#### Motivation: 
+#### Motivation
 As motivation often declines over the course of the semester, the product should include features that encourage sustained engagement. These include motivational elements such as progress tracking and streaks, as well as social accountability through connecting with friends, making studying more visible, supported, and shared.
 
 ### Our Market: (Michael Gradl)
