@@ -1,4 +1,6 @@
 ## Introduction
+...
+
 
 ### Interview with Shops: (David Gölz and Nikolai Ebert)
 [Interview Shops_Café.xlsm](https://github.com/user-attachments/files/24359345/Interview.Shops_Cafe.xlsm)
