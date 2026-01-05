@@ -1,5 +1,8 @@
 ## Introduction
-...
+
+Even after the second pitch, the target group of students remained central to the project, as their needs in terms of productivity, motivation, and learning environment continued to appear relevant and clearly identifiable. At the same time, reflection on the concept to date showed that the connection to the topic of smart cities was not yet sufficiently pronounced and that the urban dimension had been given too little consideration.
+
+Against this backdrop, the project was further developed in a targeted manner. The focus shifted to linking students' existing educational and productivity needs more closely with urban infrastructure. Instead of viewing productivity exclusively as an individual problem, it was rethought as a question of the use and organization of urban spaces. This perspective forms the basis of the third pitch, in which learning and working in an urban context are understood as an integral part of a smart city.
 
 
 ### Interview with Shops: (David Gölz and Nikolai Ebert)
