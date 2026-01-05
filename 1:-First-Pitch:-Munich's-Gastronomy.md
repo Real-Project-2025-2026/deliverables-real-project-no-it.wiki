@@ -1,5 +1,4 @@
 As our first step, we conducted research to understand the gastronomy landscape in Munich. We did not focus on one specific problem from the start. Instead, we searched openly and explored many different challenges and opportunities across the industry.
-Passt das so zu deinem Projekt?
 
 ### Summary of several Problems within Munich's Gastronomy: (Michael Gradl)
 The document paints a picture of a gastronomy sector that is under severe pressure rather than just facing minor headwinds. A key issue is very high fluctuation in guest numbers: many cafés and restaurants swing between overcrowded peak times and long periods with far too few guests, which makes it almost impossible to plan staff, purchasing and use of space in a financially sensible way.
