@@ -100,6 +100,8 @@ Location and suitability analysis of cafés:
 Based on the interviews, a qualitative assessment was made to determine which types of cafés are particularly well suited to the usage concept. This showed that not every café is equally suitable. The decisive factor is not so much the size or popularity of a location, but rather its infrastructure and daily structure.
 Cafés with clear off-peak hours, sufficient space, and a relatively quiet atmosphere offer particularly good conditions for the study concept. This analysis helped to develop an initial understanding of which partners should be approached first and how the offer must be clearly communicated to avoid misunderstandings.
 
+[Interview Shops_Café.xlsm](https://github.com/user-attachments/files/24359345/Interview.Shops_Cafe.xlsm)
+
 
 
 ### Challenges from the Perspective of Cafés
