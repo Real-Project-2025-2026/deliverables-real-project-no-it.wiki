@@ -1,5 +1,10 @@
 ## Introduction
-....
+
+Analysis of the economic situation in the restaurant industry has made it clear that this is a highly structural problem area, the causes of which are largely beyond the direct control of individual players. As the project progressed, it became clear that a sustainable and realistically implementable solution would exceed the scope and expertise of the team.
+
+Against this background, we made a conscious decision to reorient the project thematically. The starting point for this project is a problem area that we as a group can immediately relate to and understand from our own experience: working effectively and in a structured manner in everyday student life. The idea of a time planner for students emerged as the most logical intersection of our shared interests and observations. Our own difficulties in the areas of focus, time management, and productive work further confirmed the relevance of the topic and formed the basis for the development of the new project focus.
+
+
 
 ### First Student Interview: (All)
 
